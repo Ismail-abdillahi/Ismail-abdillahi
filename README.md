@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ismail Abdillahi
 
-<!--
-**Ismail-abdillahi/Ismail-abdillahi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data consultant building numbers clients can trust, from the data model to the dashboard.
 
-Here are some ideas to get you started:
+## About
+I studied Economics and Politics at the University of Bristol, where my dissertation tested whether carbon pricing cuts emissions across 142 countries. It taught me that a result is only as good as the data behind it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Now I'm a consultant at The Information Lab, helping clients turn messy data into answers they can act on. I'm currently adding Python, dbt and Git to my toolkit.
+
+## Tools
+SQL · Tableau · Power BI · Snowflake · Alteryx · R · Stata
+
+## Certifications
+Salesforce Certified Tableau Data Analyst (2026)
+
+## Working on now
+- Publishing my SQL work, one challenge at a time
+- Learning Python and dbt
+
+## Client work and blog
+See my [Data School profile and blog](https://www.thedataschool.co.uk/blog/ismail-abdillahi/).
+
+## Contact
+[Tableau Public](https://public.tableau.com/app/profile/ismail.abdillahi)
