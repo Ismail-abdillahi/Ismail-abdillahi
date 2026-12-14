@@ -20,5 +20,9 @@ Salesforce Certified Tableau Data Analyst (2026)
 ## Client work and blog
 See my [Data School profile and blog](https://www.thedataschool.co.uk/blog/ismail-abdillahi/).
 
+## Featured work
+- [sql-challenges](https://github.com/Ismail-abdillahi/sql-challenges): my solutions to LeetCode SQL 50 and Preppin' Data, with notes on the skills each one uses
+- [Data School blog](https://www.thedataschool.co.uk/blog/ismail-abdillahi/): posts on Tableau, Alteryx and SQL from my training
+
 ## Contact
 [Tableau Public](https://public.tableau.com/app/profile/ismail.abdillahi)
